@@ -5,11 +5,11 @@ Ett REST-API för en Harry Potter-boksamling. Med API:t kan användaren lägga t
 ## Starta projektet lokalt
 Projektet körs med NodeJS och en lokal MySQL-server.
 
-1. Kör `npm ci` i projektmappen för att installera beroendena.
-2. Starta MySQL och kör `schema.sql` i MySQL Workbench. Det skapar databasen `harry_potter` och tabellen `books`.
-3. Kopiera `.env.example` till `.env`. I PowerShell kan du köra `Copy-Item .env.example .env`.
-4. Fyll i dina lokala MySQL-uppgifter i `.env`. Använd `DB_HOST=127.0.0.1`, `DB_PORT=3306` och `DB_NAME=harry_potter` om du använder standardinställningarna för projektet. Ange ditt MySQL-användarnamn och lösenord i `DB_USER` och `DB_PASSWORD`.
-5. Kör `npm start` och öppna `http://127.0.0.1:3000/api/books`. Om tabellen är tom får du svaret `[]`.
+1. Kör npm ci i projektmappen för att installera beroendena.
+2. Starta MySQL och kör schema.sql i MySQL Workbench. Det skapar databasen harry_potter och tabellen books.
+3. Kopiera .env.example till .env. I PowerShell kan du köra Copy-Item .env.example .env.
+4. Fyll i dina lokala MySQL-uppgifter i .env. Använd DB_HOST=127.0.0.1, DB_PORT=3306 och DB_NAME=harry_potter om du använder standardinställningarna för projektet. Ange ditt MySQL-användarnamn och lösenord i DB_USER och DB_PASSWORD.
+5. Kör npm start och öppna http://127.0.0.1:3000/api/books. Om tabellen är tom får du svaret [].
 
 ## API-endpoints
 Bas-URL är `http://127.0.0.1:3000`.
