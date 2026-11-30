@@ -2,28 +2,21 @@
 
 Ett REST-API för en Harry Potter-boksamling. Med API:t kan användaren lägga till, hämta, uppdatera och ta bort böcker samt hålla reda på vilka du har läst. Webbtjänsten är byggd med **Fastify** och lagrar data i **MySQL**.
 
-## Starta projektet lokalt
-Projektet körs med NodeJS och en lokal MySQL-server.
+# Laboration 2.2 – Harry Potter API
 
-1. Kör npm ci i projektmappen för att installera beroendena.
-2. Starta MySQL och kör schema.sql i MySQL Workbench. Det skapar databasen harry_potter och tabellen books.
-3. Kopiera .env.example till .env. I PowerShell kan du köra Copy-Item .env.example .env.
-4. Fyll i dina lokala MySQL-uppgifter i .env. Använd DB_HOST=127.0.0.1, DB_PORT=3306 och DB_NAME=harry_potter om du använder standardinställningarna för projektet. Ange ditt MySQL-användarnamn och lösenord i DB_USER och DB_PASSWORD.
-5. Kör npm start och öppna http://127.0.0.1:3000/api/books. Om tabellen är tom får du svaret [].
+Ett REST-API för en Harry Potter-boksamling. API:t är byggt med Fastify, lagrar böcker i MySQL och returnerar svar i JSON. Du kan lägga till, hämta, uppdatera och ta bort böcker.
 
-## API-endpoints
-Bas-URL är `http://127.0.0.1:3000`.
+## CRUD-endpoints
 
-| Metod | Endpoint | Funktion | Status vid lyckat anrop |
+| CRUD | Metod | URL | Funktion |
 |---|---|---|---|
-| `POST` | `/api/books` | Skapar en bok | `201 Created` |
-| `GET` | `/api/books` | Hämtar alla böcker | `200 OK` |
-| `GET` | `/api/books/:id` | Hämtar en bok med angivet ID | `200 OK` |
-| `PUT` | `/api/books/:id` | Uppdaterar en bok med angivet ID | `200 OK` |
-| `DELETE` | `/api/books/:id` | Tar bort en bok och returnerar ett JSON-meddelande | `200 OK` |
+| Create | POST | `http://127.0.0.1:3000/api/books` | Lägger till en bok |
+| Read | GET | `http://127.0.0.1:3000/api/books` | Hämtar alla böcker |
+| Read | GET | `http://127.0.0.1:3000/api/books/:id` | Hämtar en bok |
+| Update | PUT | `http://127.0.0.1:3000/api/books/:id` | Uppdaterar en bok |
+| Delete | DELETE | `http://127.0.0.1:3000/api/books/:id` | Tar bort en bok |
 
-Byt ut `:id` mot bokens ID i databasen. Om POST-svaret innehåller `"id": 2` är adressen `http://127.0.0.1:3000/api/books/2`. Fältet `book_number` anger bokens nummer i serien.
-
+Byt ut `:id` mot bokens ID, till exempel `1`. POST och PUT tar emot fälten `title`, `book_number` och `is_read` som JSON.
 
 ## Videodemonstration
 https://youtu.be/4t1tFks_IE8
