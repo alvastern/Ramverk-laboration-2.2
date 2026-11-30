@@ -1,6 +1,6 @@
 const mysql = require('mysql2/promise'); // Importerar MySQL med stöd för promise
 
-// Tabell som lagrar databasanslutningen
+// Lagrar databasanslutningen
 const pool = mysql.createPool({
   host: process.env.DB_HOST,
   port: Number(process.env.DB_PORT || 3306),
