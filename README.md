@@ -1,9 +1,9 @@
 # Laboration 2.2 – Harry Potter API
 
-Ett REST-API för en Harry Potter-boksamling. Med API:t kan du lägga till, hämta, uppdatera och ta bort böcker samt hålla reda på vilka du har läst. Webbtjänsten är byggd med **Fastify** och lagrar data i **MySQL**. Svaren returneras i JSON-format.
+Ett REST-API för en Harry Potter-boksamling. Med API:t kan användaren lägga till, hämta, uppdatera och ta bort böcker samt hålla reda på vilka du har läst. Webbtjänsten är byggd med **Fastify** och lagrar data i **MySQL**.
 
 ## Starta projektet lokalt
-Du behöver Node.js 22 eller senare och en lokal MySQL-server.
+Projektet körs med NodeJS och en lokal MySQL-server.
 
 1. Kör `npm ci` i projektmappen för att installera beroendena.
 2. Starta MySQL och kör `schema.sql` i MySQL Workbench. Det skapar databasen `harry_potter` och tabellen `books`.
@@ -26,5 +26,4 @@ Byt ut `:id` mot bokens ID i databasen. Om POST-svaret innehåller `"id": 2` är
 
 
 ## Videodemonstration
-
-[Länk till videodemonstrationen](KLISTRA_IN_VIDEOLÄNK_HÄR)
+https://youtu.be/4t1tFks_IE8
