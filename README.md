@@ -2,10 +2,6 @@
 
 Ett REST-API för en Harry Potter-boksamling. Med API:t kan användaren lägga till, hämta, uppdatera och ta bort böcker samt hålla reda på vilka du har läst. Webbtjänsten är byggd med **Fastify** och lagrar data i **MySQL**.
 
-# Laboration 2.2 – Harry Potter API
-
-Ett REST-API för en Harry Potter-boksamling. API:t är byggt med Fastify, lagrar böcker i MySQL och returnerar svar i JSON. Du kan lägga till, hämta, uppdatera och ta bort böcker.
-
 ## CRUD-endpoints
 
 | CRUD | Metod | URL | Funktion |
