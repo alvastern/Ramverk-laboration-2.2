@@ -1,3 +1,6 @@
+/* Här finns de fem anropen för att hämta, skapa, uppdatera och ta bort böcker. 
+Fastify validerar också vilka fält som måste skickas med POST och PUT.*/
+
 const books = require('../controllers/books');
 
 // Bokschemat skickas i request body med POST och PUT
